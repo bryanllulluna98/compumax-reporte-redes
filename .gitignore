@@ -1,0 +1,8 @@
+# Ignorar archivos de datos crudos (privacidad)
+*.csv
+*.xlsx
+*.xls
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
