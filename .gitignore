@@ -1,8 +1,14 @@
-# Ignorar archivos de datos crudos (privacidad)
+# Datos crudos (privacidad: no subir exportaciones internas al repo público)
 *.csv
 *.xlsx
 *.xls
+data/raw/**/*.csv
+data/raw/**/*.xlsx
+data/raw/**/*.xls
 
-# Archivos del sistema
+# Archivos del sistema y editores
 .DS_Store
 Thumbs.db
+desktop.ini
+.vscode/
+node_modules/
