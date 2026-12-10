@@ -51,4 +51,4 @@ Aplicación web estática e interactiva para analizar, visualizar y presentar el
 - [x] Análisis inicial Oct–Dic 2026 y presentación interactiva.
 - [x] Despliegue en GitHub Pages (`index.html`).
 - [x] Normalización de estructura de carpetas, `README.md` y `AGENTS.md`.
-- [ ] **Generador Web ("Arrastrar y Soltar"):** Cargar archivos `.csv` de Facebook y `.xlsx` de TikTok directamente en el navegador para generar/descargar reportes mensuales automáticamente sin backend.
+- [x] **Generador Web ("Arrastrar y Soltar"):** Cargar archivos `.csv` de Facebook y `.xlsx` de TikTok directamente en el navegador (`+ Cargar Datos`) con deduplicación automática y diseño 100% responsive.
